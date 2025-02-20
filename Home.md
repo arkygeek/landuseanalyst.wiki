@@ -1,2 +1,2 @@
 Welcome to the landuseanalyst wiki!
-[Class Inheritance Docs](cppArchive/docs/la/html/index.html)
+[Class Inheritance Docs](la/docs/la/html/index.html)
